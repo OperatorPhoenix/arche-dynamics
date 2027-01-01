@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'ARCHĒ (arche-dynamics): Foundational Mathematics of Saturating Hypergraph Dynamics'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/arche-dynamics
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/arche-dynamics/blob/main/LICENSE
+abstract: Standalone Mathlib-only Lean 4 formalization and zero-PyTorch Python reference library for Saturating
+  Hypergraph Dynamics, covering positive-deadzone saddle-node thresholds, fractional vs. full-step decay
+  tails, four-level prescribed-macro behavioral quotients, arity-2 Minsky universality, and temporal-skew
+  Byzantine consensus.
+keywords:
+- arche
+- saturating-hypergraph-dynamics
+- divisive-normalization
+- behavioral-quotients
+- byzantine-consensus
+- lean4
+references:
+- type: report
+  title: 'P01: Phase Diagrams, Quorum Latency, Prescribed-Macro Quotients, and Composed Byzantine Consensus
+    in Saturating Multilinear Hypergraphs'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P01_arche_saturating_hypergraph_dynamics.md

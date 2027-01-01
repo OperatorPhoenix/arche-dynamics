@@ -1,0 +1,39 @@
+{
+  "dist_info_files": {
+    "arche_dynamics-0.1.6.dist-info/METADATA": "3a7a72cec552b1d6a65095bda8bda2958382f0b6a5b34b359f980bbd928bd027",
+    "arche_dynamics-0.1.6.dist-info/RECORD": "77d4c621c89cbd3fb62cef227d48505708523a648b9bfa150dabccebea7fcb8b",
+    "arche_dynamics-0.1.6.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "arche_dynamics-0.1.6.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "arche_dynamics-0.1.6.dist-info/top_level.txt": "855509a62f354a0cc0dfd32a339859c2ef2c1e4b930f22f68c101840bb707c8e"
+  },
+  "dist_name": "arche-dynamics",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 12,
+  "installed_files": {
+    "arche_dynamics/__init__.py": "5b009c2c5456a1a57f20d6d02df049a8c22b35026bf698c5b9f878ee2f990f23",
+    "arche_dynamics/_quotient_gluing.py": "bb9b695b99e588feababec372b2facda20121f37a42ac57b9090f98c8ef5a9b7",
+    "arche_dynamics/_quotient_lumpability.py": "add038ba7d22978d5f4cb59e956ba7dd2de0e48dea6786ef69a82d5fd6be8cbb",
+    "arche_dynamics/cuda_stepper.py": "5c80521359342eb923969347f5e84235ad8a080435163465b01d138e8cd1e023",
+    "arche_dynamics/enclosures.py": "e402db85557a1c66435a547c27c8f8723a6ad1895d830d9ad2480a6b875c8e14",
+    "arche_dynamics/lifters.py": "c744701e69e444a06cc3a058252588a2263eba1c09759760a0de4078520e5b11",
+    "arche_dynamics/phase_and_semiconjugacy.py": "c0ca528cb6c91b5dae4d6e443245b9f793392dee42b84479eed629e785c19148",
+    "arche_dynamics/physics.py": "30dc91bb8861659bb1924e86b9204bf46829dbfeee1fb31d6a7ffe3f499f2fc1",
+    "arche_dynamics/quotient.py": "8b83c7b64939dbf85e7f32a0a66973a38a308e7626c670c5d61e0474ec7491a8",
+    "arche_dynamics/readout.py": "dcf0cd3d6a7ded2d6ed62af0f100b1eabb10f09ae1e29814d9fa225f82002ea9",
+    "arche_dynamics/schema.py": "484fb283613ba4d84eb488e004873698e020356c4afc33cbb2ba65952ee31688",
+    "arche_dynamics/verify.py": "94619c903ee9183b62fa349de1e7c70b4669ed292bd70fb1ea81507715a7113f"
+  },
+  "py_pkg": "arche_dynamics",
+  "repo": "arche-dynamics",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "3ee35b7123e33257f019a5736d199646f058cd2dca0fa0ca168465d92b31742e",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "1959f7c26a13ef0f1ec7ca378edd5cd6d4d030d245bc0536e8879834dc0bc62b",
+    "pyproject.toml": "c3885e2f6b16039f6266786e2ce17c4493a2c50c11303921ecedd3764c26b4dd"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.6",
+  "wheel_dist_info_sha256": "a83153bd5bb5cb38044447dd675aa2394bfe737e615068b0169f070b23d97967",
+  "wheel_installed_payload_sha256": "b7a7e4df9bca6bfbd093fad570b5e2df7ad77f5631cb7a4421501255858fd30d"
+}
